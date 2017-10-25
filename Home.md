@@ -1,4 +1,5 @@
 # Welcome to the MeBot wiki!
+This wiki is a brief introduction to MeBot's implementation and features.
 
 ## MeBot is chatbot using...
 - Kakao Auto Reply API 
