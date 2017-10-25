@@ -1,8 +1,10 @@
 # Welcome to the MeBot wiki!
 
 ## MeBot is chatbot
-> using kakao auto reply api 
+> Using Kakao Auto Reply API 
 
-> using AWS - apache, php 
+> Server: Using AWS - apache, php
 
-Link: http://mebot.kro.kr/
+> Laguage: Node.js & PHP & Python...
+
+Sever Address: http://mebot.kro.kr/
