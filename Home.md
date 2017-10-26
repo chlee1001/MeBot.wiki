@@ -3,8 +3,8 @@ This wiki is a brief introduction to MeBot's implementation and features.
 
 ## What is MeBot
 Mebot is chatbot for a convenient life.
-![MeBot](http://kakao.mebot.kro.kr/Mebot.png)
 
+<img src="http://kakao.mebot.kro.kr/Mebot.png" width="33%"></img>
 #### Using
 - Kakao Auto Reply API 
 - AWS - Ubuntu, apache, php
