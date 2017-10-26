@@ -29,7 +29,8 @@ using Cloud Vision API by Google
 </blockquote>
 
 <blockquote> 
-<p>Q&A Function... ex) Gachon University's School meal's information, Weather ...</p>
+<p> Q&A Function... </p>
+<p> ex) Gachon University's School meal's information, Weather ...</p>
 using 밥대생API or Parsing the school site, weather API.
 </blockquote>
 
