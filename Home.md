@@ -3,6 +3,7 @@ This wiki is a brief introduction to MeBot's implementation and features.
 
 ## What is MeBot
 Mebot is chatbot for a convenient life.
+![MeBot](http://kakao.mebot.kro.kr/Mebot.png)
 
 #### Using
 - Kakao Auto Reply API 
