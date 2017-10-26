@@ -19,17 +19,17 @@ using Cloud Vision API by Google
 </blockquote>
 
 <blockquote> 
-Management Schedule function
+<p>Management Schedule function</p>
 직접 코드로 제작
 </blockquote>
 
 <blockquote> 
-Date notification(reminder) function
+<p>Date notification(reminder) function</p>
 직접 코드로 제작
 </blockquote>
 
 <blockquote> 
-Q&A Function... ex) Gachon University's School meal's information, Weather ...
+<p>Q&A Function... ex) Gachon University's School meal's information, Weather ...</p>
 using 밥대생API or Parsing the school site, weather API.
 </blockquote>
 
