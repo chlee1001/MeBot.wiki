@@ -38,6 +38,9 @@ Self-producing
 using 밥대생API or Parsing the school homepage, Weather API.
 </blockquote>
 
+## Development wiki reference
+* [카카오 봇 API 간단설명](https://github.com/chlee1001/MeBot/wiki/Quick-description-of-Kakao-chatbot-API)
+
 
 ## More
 PPT: http://kakao.mebot.kro.kr/etc/PPT/Me%20Bot_github_upload.pptx
