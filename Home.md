@@ -15,8 +15,8 @@ This wiki provides a brief introduction about MeBot's implementation and functio
      Can't find **MeBot** in KaKao search function
 
 
-              But You can add a friend by clicking on this link.
-<p><site><a href="https://pf.kakao.com/_enfxixl">Add on Friend</a></site></p>
+     But You can add a friend by clicking on this link.
+     <site><a href="https://pf.kakao.com/_enfxixl">Add on Friend</a></site>
 
 #### Using
 - Kakao Auto Reply API 
