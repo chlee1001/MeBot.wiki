@@ -5,6 +5,5 @@ We made server using **AWS-EC2**, OS is Ubuntu
 
 
 And We used the **Xshell5** and **WICSCP** applications to manage the server.
-<p><img src="http://kakao.mebot.kro.kr/etc/server1.PNG" width="60%">
-<img src="http://kakao.mebot.kro.kr/etc/server2.PNG" width="50%"></img></p>
+<p><img src="http://kakao.mebot.kro.kr/etc/server1.PNG" width="50%"><img src="http://kakao.mebot.kro.kr/etc/server2.PNG" width="45%"></img></p>
 
