@@ -61,6 +61,6 @@ using 밥대생API or Parsing the school homepage, Weather API.
 ## More
 PPT: http://kakao.mebot.kro.kr/etc/PPT/Me%20Bot_github_upload.pptx
 
-About Server: [server](https://github.com/chlee1001/MeBot/wiki/About Server)
+About Server: [server](https://github.com/chlee1001/MeBot/wiki/About-Server)
 
 Sever Address: http://mebot.kro.kr/
