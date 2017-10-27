@@ -11,7 +11,8 @@ This wiki provides a brief introduction about MeBot's implementation and functio
 
 **_State_**  
 
-              Can't find **MeBot** in KaKao search function
+
+ Can't find **MeBot** in KaKao search function
 
 
               But You can add a friend by clicking on this link.
