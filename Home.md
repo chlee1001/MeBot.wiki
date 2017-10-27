@@ -6,7 +6,9 @@ Mebot is chatbot for a convenient life.
 
 <img src="http://kakao.mebot.kro.kr/etc/mebot.png" width="36%"></img>
 <p>State: Disable friend search function</p>
-but <p><site><a href="https://pf.kakao.com/_enfxixl">Add on Friend</a></site></p>
+But You can add a friend by clicking on this link. 
+<p><site><a href="https://pf.kakao.com/_enfxixl">Add on Friend</a></site></p>
+
 #### Using
 - Kakao Auto Reply API 
 - AWS - Ubuntu, apache, php
