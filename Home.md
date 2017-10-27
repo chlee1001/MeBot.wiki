@@ -22,21 +22,22 @@ using Cloud Vision API by Google
 
 <blockquote> 
 <p>Management Schedule function</p>
-직접 코드로 제작
+Self-producing
 </blockquote>
 
 <blockquote> 
 <p>Date notification(reminder) function</p>
-직접 코드로 제작
+Self-producing
 </blockquote>
 
 <blockquote> 
 <p> Q&A Function... </p>
-<p> ex) Gachon University's School meal's information, Weather ...</p>
-using 밥대생API or Parsing the school site, weather API.
+<p> ex) Gachon University's School meal's information, Weather information, Providing restaurants' information around the school</p>
+using 밥대생API or Parsing the school homepage, Weather API.
 </blockquote>
 
 
 ## More
 PPT: http://kakao.mebot.kro.kr/etc/PPT/Me%20Bot_github_upload.pptx
+
 Sever Address: http://mebot.kro.kr/
