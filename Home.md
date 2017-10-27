@@ -38,4 +38,5 @@ using 밥대생API or Parsing the school site, weather API.
 
 
 ## More
+PPT: http://kakao.mebot.kro.kr/etc/PPT/Me%20Bot_github_upload.pptx
 Sever Address: http://mebot.kro.kr/
