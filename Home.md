@@ -12,11 +12,11 @@ This wiki provides a brief introduction about MeBot's implementation and functio
 **_State_**  
 
 
-     Can't find **MeBot** in KaKao search function
+     Can't find **MeBot** in KaKao plus friend.
 
 
      But You can add a friend by clicking on this link.
-     <site><a href="https://pf.kakao.com/_enfxixl">Add on Friend</a></site>
+     <p><site><a href="https://pf.kakao.com/_enfxixl">Add on Friend</a></site></p>
 
 #### Using
 - Kakao Auto Reply API 
