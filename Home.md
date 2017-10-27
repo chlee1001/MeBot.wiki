@@ -17,10 +17,11 @@ This wiki provides a brief introduction about MeBot's implementation and functio
 
 <site><a href="https://pf.kakao.com/_enfxixl">Add on Friend</a></site>
 
-#### Using
-- Kakao Auto Reply API 
-- AWS - Ubuntu, apache, php
-- Laguage - Node.js & PHP & Python...
+
+**_Using_**
+     - Kakao Auto Reply API 
+     - AWS - Ubuntu, apache, php
+     - Laguage - Node.js & PHP & Python...
 
 ## MeBot's Function
 <blockquote> 
