@@ -5,8 +5,8 @@ This wiki is a brief introduction to MeBot's implementation and features.
 Mebot is chatbot for a convenient life.
 
 <img src="http://kakao.mebot.kro.kr/etc/mebot.png" width="36%"></img>
-<p>State: Disable friend addon function</p>
-
+<p>State: Disable friend search function</p>
+but <p><site><a href="https://pf.kakao.com/_enfxixl">Add on Friend</a></site></p>
 #### Using
 - Kakao Auto Reply API 
 - AWS - Ubuntu, apache, php
