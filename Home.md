@@ -9,10 +9,10 @@ This wiki provides a brief introduction about MeBot's implementation and functio
 <img src="http://kakao.mebot.kro.kr/etc/mebot.png" width="36%"></img>
 
 
-<p>State : Disable friend search function
+State : Can't find **MeBot** in KaKao search function
 
 
-But You can add a friend by clicking on this link.</p> 
+But You can add a friend by clicking on this link.
 <p><site><a href="https://pf.kakao.com/_enfxixl">Add on Friend</a></site></p>
 
 #### Using
