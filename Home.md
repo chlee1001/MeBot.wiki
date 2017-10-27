@@ -4,7 +4,8 @@ This wiki provides a brief introduction about MeBot's implementation and functio
 
 ## What is MeBot
 **Mebot** is chatbot which providing a convenient and efficient life for users.  
-  
+ 
+ 
 <img src="http://kakao.mebot.kro.kr/etc/mebot.png" width="36%"></img>
 <p>State : Disable friend search function
 
