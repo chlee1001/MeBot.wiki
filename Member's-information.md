@@ -15,7 +15,7 @@ This page introduce about each member and member's role.
 **_Role_**
 
 
-     
+     Search picture information    
 
 
 ## Kim Seo Yoon
@@ -30,7 +30,7 @@ This page introduce about each member and member's role.
 **_Role_**
 
 
-     
+     Schedule management   
 
 
 
@@ -46,7 +46,7 @@ This page introduce about each member and member's role.
 **_Role_**
 
 
-     
+     Introdeuce message          
 
 
 
@@ -62,5 +62,5 @@ This page introduce about each member and member's role.
 **_Role_**
 
 
-     
+     Information providing
 
