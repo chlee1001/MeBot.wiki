@@ -7,9 +7,9 @@ This page introduce about each member and member's role.
 **_Introduce_**
 
 
-     Major : Software Department
+     Major      : Software Department
      Student ID : 201532716
-     E-mail : starfishd@naver.com
+     E-mail     : starfishd@naver.com
 
 
 **_Role_**
