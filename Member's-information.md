@@ -15,7 +15,7 @@ This page introduce about each member and member's role.
 **_Role_**
 
 
-     Picture
+     
 
 
 ## Kim Seo Yoon
@@ -30,7 +30,7 @@ This page introduce about each member and member's role.
 **_Role_**
 
 
-     Picture
+     
 
 
 
@@ -46,7 +46,7 @@ This page introduce about each member and member's role.
 **_Role_**
 
 
-     Picture
+     
 
 
 
@@ -62,5 +62,5 @@ This page introduce about each member and member's role.
 **_Role_**
 
 
-     Picture
+     
 
