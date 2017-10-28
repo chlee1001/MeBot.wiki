@@ -50,7 +50,7 @@ This page introduce about each member and member's role.
 
 
 
-## Lee Chae Hyeun
+## Lee Chae Hyeon
 **_Introduce_**
 
 
