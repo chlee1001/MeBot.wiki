@@ -9,7 +9,7 @@ This page introduce about each member and member's role.
 
      Major      : Software Department
      Student ID : 201532716
-     E-mail     : starfishd@naver.com
+     E-mail     : starfishda@naver.com
 
 
 **_Role_**
@@ -38,7 +38,9 @@ This page introduce about each member and member's role.
 **_Introduce_**
 
 
-     Mebot is chatbot which providing a convenient and efficient life for users. 
+     Major      : Software Department
+     Student ID : 201635813
+     E-mail     : pjh970820@naver.com
 
 
 **_Role_**
@@ -52,7 +54,9 @@ This page introduce about each member and member's role.
 **_Introduce_**
 
 
-     Mebot is chatbot which providing a convenient and efficient life for users. 
+     Major      : Software Department
+     Student ID : 201635841
+     E-mail     : chlee1001@naver.com
 
 
 **_Role_**
