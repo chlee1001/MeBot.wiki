@@ -59,8 +59,8 @@ using 밥대생API or Parsing the school homepage, Weather API.
 
 
 ## More
-PPT: <site><a href="http://kakao.mebot.kro.kr/etc/PPT/Me%20Bot_github_upload.pptx">First proposal presentation</a></site>
+PPT           : <site><a href="http://kakao.mebot.kro.kr/etc/PPT/Me%20Bot_github_upload.pptx">First proposal presentation</a></site>
 
-About Server: [server](https://github.com/chlee1001/MeBot/wiki/About-Server)
+About Server  : [server](https://github.com/chlee1001/MeBot/wiki/About-Server)
 
-Sever Address: http://mebot.kro.kr/
+Sever Address : http://mebot.kro.kr/
