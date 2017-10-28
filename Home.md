@@ -2,7 +2,7 @@
 This wiki provides a brief introduction about MeBot's implementation and functionality.
 
 
-# What is MeBot
+## What is MeBot
 
 
 <img src="http://kakao.mebot.kro.kr/etc/mebot.png" width="36%"></img>
