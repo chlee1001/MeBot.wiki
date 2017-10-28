@@ -22,7 +22,9 @@ This page introduce about each member and member's role.
 **_Introduce_**
 
 
-     Mebot is chatbot which providing a convenient and efficient life for users. 
+     Major      : Software Department
+     Student ID : 201635805
+     E-mail     : pkhssy@naver.com
 
 
 **_Role_**
