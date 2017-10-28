@@ -7,3 +7,9 @@ This page introduce about each member and member's role.
 
 
 ## Kim Seo Yoon
+
+
+## Park Jeong Hoon
+
+
+## Lee Chae Hyeun
