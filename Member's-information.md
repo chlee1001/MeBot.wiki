@@ -7,7 +7,9 @@ This page introduce about each member and member's role.
 **_Introduce_**
 
 
-     Mebot is chatbot which providing a convenient and efficient life for users. 
+     Major : Software Department
+     Student ID : 201532716
+     E-mail : starfishd@naver.com
 
 
 **_Role_**
