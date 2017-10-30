@@ -3,7 +3,7 @@ This page introduce about server which we use for construct.
 
 ## Server
 
-We made server using **_AWS-EC_2**, OS is Ubuntu
+We made server using **_AWS-EC2_**, OS is Ubuntu
 <p><img src="http://kakao.mebot.kro.kr/etc/server0.PNG" width="70%"></img></p>
 
 
