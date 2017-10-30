@@ -1,5 +1,5 @@
 # About Server
-This page introduce about server which we use for construct.
+This page introduce about application and program which we use for server construct.
 
 ## Server
 
