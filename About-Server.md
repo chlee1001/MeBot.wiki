@@ -1,3 +1,6 @@
+# Server
+This page introduce about server which we use for construct.
+
 ## Server
 
 We made server using **AWS-EC2**, OS is Ubuntu
