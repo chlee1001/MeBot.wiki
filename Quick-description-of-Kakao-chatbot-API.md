@@ -29,5 +29,5 @@
 | /chat_room/:user_key | DELETE | 사용자가 채팅방 나가기를 해서 채팅방을 목록에서 삭제했을 경우 해당 정보를 파트 |
 
 <p>Sources : <site><a href="https://github.com/plusfriend/auto_reply">카카오톡 플러스친구 API v. 2.0 개요</a></site></p>
-[wiki]: http://en.wikipedia.org/wiki/Markdown#Syntax_examples "위키백과 Markdown 항목"
+
 
