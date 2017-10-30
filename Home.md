@@ -50,8 +50,9 @@ Self-producing
 
 <blockquote> 
 <p> Q&A Function... </p>
-<p> ex) Gachon University's School meal's information, Weather information, Providing restaurants' information around the school</p>
-using 밥대생API or Parsing the school homepage, Weather API.
+<p> ex) Gachon University's School meal's information using 밥대생 API & JSON parser</p>
+<p> ex) Weather information using Weather API </p>
+<p> ex) Providing restaurants' information around the school</p>
 </blockquote>
 
 ## Development wiki reference
