@@ -28,7 +28,7 @@ This wiki provides a brief introduction about MeBot's implementation and functio
 
      * Kakao Auto Reply API 
      * AWS - Ubuntu, apache, php
-     * Laguage - Node.js & PHP & Python...
+     * Laguage - Node.js, JSON & PHP & Python...
 
 ## MeBot's Function
 <blockquote> 
@@ -50,7 +50,7 @@ Self-producing
 
 <blockquote> 
 <p> Q&A Function... </p>
-<p> ex) Gachon University's School meal's information using 밥대생 API & JSON parser</p>
+<p> ex) Gachon University's School meal's information using 밥대생 API</p>
 <p> ex) Weather information using Weather API </p>
 <p> ex) Providing restaurants' information around the school</p>
 </blockquote>
