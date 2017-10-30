@@ -1,4 +1,4 @@
-# Server
+# About Server
 This page introduce about server which we use for construct.
 
 ## Server
