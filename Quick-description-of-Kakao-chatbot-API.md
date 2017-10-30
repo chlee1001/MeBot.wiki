@@ -28,5 +28,5 @@
 | /friend| DELETE | 특정 카카오톡 이용자가 플러스친구/옐로아이디를 친구로 추가하거나 차단하는 경우 해당 정보를 파트너사 서버로 전달하는 API입니다.|
 | /chat_room/:user_key | DELETE | 사용자가 채팅방 나가기를 해서 채팅방을 목록에서 삭제했을 경우 해당 정보를 파트 |
 
-<p><site><a href="https://github.com/plusfriend/auto_reply">Sources: 카카오톡 플러스친구 API v. 2.0 개요</a></site></p>
+Sources : <p><site><a href="https://github.com/plusfriend/auto_reply">카카오톡 플러스친구 API v. 2.0 개요</a></site></p>
 
