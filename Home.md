@@ -59,9 +59,10 @@ This wiki provides a brief introduction about MeBot's implementation and functio
 
 <blockquote>
      <p>Q&A Function...</p>
-     <p>ex) Gachon University's School meal's information using 밥대생 API</p>
-     <p>ex) Weather information using Weather API</p>
-     <p>ex) Providing restaurants' information around the school</p>
+     <p>- Gachon University's School meal's information using 밥대생 API</p>
+     <p>- Weather information using Weather API</p>
+     <p>- Translater (ko->en) using Naver Papago API </p>
+     <p>- Providing restaurants' information around the school</p>
 </blockquote>
 
 ## Development wiki reference
