@@ -32,8 +32,7 @@ This wiki provides a brief introduction about MeBot's implementation and functio
 ## MeBot's Function
 <blockquote>
      <p>Image Search(analysis) function</p>
-     <p>using Cloud Vision API by Google</p>
-<site><a href="https://cloud.google.com/vision/">Cloud Vision API</a></site>
+     <p>using <site><a href="https://cloud.google.com/vision/">Cloud Vision API</a></site> by Google</p>
 </blockquote>
 
 
@@ -59,9 +58,9 @@ This wiki provides a brief introduction about MeBot's implementation and functio
 
 <blockquote>
      <p>Q&A Function...</p>
-     <p>- Gachon University's School meal's information using 밥대생 API</p>
-     <p>- Weather information using Weather API</p>
-     <p>- Translater (ko->en) using Naver Papago API </p>
+     <p>- Gachon University's School meal's information using <site><a href="https://github.com/bablabs/bds-openapi">BDS API</a></site> by bablabs</p>
+     <p>- Weather information using <site><a href="https://developers.skplanetx.com/apidoc/kor/weather/information/">Weather API</a></site> by SK planet Developers</p>
+     <p>- Translater (ko->en) using <site><a href="https://developers.naver.com/docs/nmt/reference/">Naver Papago API</a></site> Naver Developers</p>
      <p>- Providing restaurants' information around the school</p>
 </blockquote>
 
