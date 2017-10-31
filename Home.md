@@ -8,13 +8,13 @@ This wiki provides a brief introduction about MeBot's implementation and functio
 <img src="http://kakao.mebot.kro.kr/etc/mebot.png" width="36%"></img>
 
 
-**_About_**
+* **_About_**
 
 
      Mebot is chatbot which providing a convenient and efficient life for users. 
 
 
-**_State_**  
+* **_State_**  
 
 
      Can't find MeBot in KaKao plus friend yet.
@@ -23,7 +23,7 @@ This wiki provides a brief introduction about MeBot's implementation and functio
 <site><a href="https://pf.kakao.com/_enfxixl">Add on Friend</a></site>
 
 
-**_Using_**
+* **_Using_**
 
 
      * Kakao Auto Reply API 
