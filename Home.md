@@ -8,22 +8,21 @@ This wiki provides a brief introduction about MeBot's implementation and functio
 <img src="http://kakao.mebot.kro.kr/etc/mebot.png" width="36%"></img>
 
 
-* **_About_**
+**_About_**
 
 
      Mebot is chatbot which providing a convenient and efficient life for users. 
 
 
-* **_State_**  
+**_State_**  
 
 
      Can't find MeBot in KaKao plus friend yet.
      But You can add a friend by clicking on this link.
+<site><a href="https://pf.kakao.com/_enfxixl">Add on Friend</a></site>
 
-　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　<site><a href="https://pf.kakao.com/_enfxixl">Add on Friend</a></site>
 
-
-* **_Using_**
+**_Using_**
 
 
      * Kakao Auto Reply API 
@@ -31,30 +30,38 @@ This wiki provides a brief introduction about MeBot's implementation and functio
      * Laguage - Node.js, JSON & PHP & Python...
 
 ## MeBot's Function
-<blockquote> 
-     Image Search(analysis) function
-
-
-     using Cloud Vision API by Google
-<p><site><a href="https://cloud.google.com/vision/">Cloud Vision API</a></site></p>
+<blockquote>
+     <p>Image Search(analysis) function</p>
+     <p>using Cloud Vision API by Google</p>
+<site><a href="https://cloud.google.com/vision/">Cloud Vision API</a></site>
 </blockquote>
 
 
-<blockquote> 
+<hr>
+
+
+<blockquote>
 <p>Management Schedule function</p>
-Self-producing
+<p>Self-producing</p>
 </blockquote>
 
-<blockquote> 
-<p>Date notification(reminder) function</p>
-Self-producing
+
+<hr>
+
+
+<blockquote>
+     <p>Date notification(reminder) function</p>
+     <p>Self-producing</p>
 </blockquote>
 
-<blockquote> 
-<p> Q&A Function... </p>
-<p> ex) Gachon University's School meal's information using 밥대생 API</p>
-<p> ex) Weather information using Weather API </p>
-<p> ex) Providing restaurants' information around the school</p>
+
+<hr>
+
+<blockquote>
+     <p>Q&A Function...</p>
+     <p>ex) Gachon University's School meal's information using 밥대생 API</p>
+     <p>ex) Weather information using Weather API</p>
+     <p>ex) Providing restaurants' information around the school</p>
 </blockquote>
 
 ## Development wiki reference
