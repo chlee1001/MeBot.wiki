@@ -61,7 +61,7 @@ This wiki provides a brief introduction about MeBot's implementation and functio
      <p>- Gachon University's School meal's information using <site><a href="https://github.com/bablabs/bds-openapi">BDS API</a></site> by bablabs</p>
      <p>- Weather information using <site><a href="https://developers.skplanetx.com/apidoc/kor/weather/information/">Weather API</a></site> by SK planet Developers</p>
      <p>- Translater (ko->en) using <site><a href="https://developers.naver.com/docs/nmt/reference/">Naver Papago API</a></site> Naver Developers</p>
-     <p>- Providing restaurants' information around the school using <site><a href="https://developers.naver.com/docs/search/local/">Naver Search API</a></site> Naver Developers</p>
+     <p>- Restaurants' information around the school using <site><a href="https://developers.naver.com/docs/search/local/">Naver Search API</a></site> Naver Developers</p>
 </blockquote>
 
 ## Development wiki reference
