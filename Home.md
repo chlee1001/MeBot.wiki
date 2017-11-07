@@ -5,7 +5,7 @@ This wiki provides a brief introduction about MeBot's implementation and functio
 ## What is MeBot
 
 
-<img src="http://kakao.mebot.kro.kr/etc/mebot.png" width="36%"></img>
+<img src="http://kakao.mebot.kro.kr/etc/img/mebot.png" width="36%"></img>
 
 
 **_About_**
