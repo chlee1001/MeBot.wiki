@@ -6,4 +6,4 @@
 ### 식당 더보기 기능 <네이버 검색 api를 이용해 얻은 가천대 주변의 100개의 식당 리스트를 DB화 한 후 테이블 형태로 웹페이지에서 출력>
 <img src="http://kakao.mebot.kro.kr/MeBot/public/images/wiki/restaurantList1.jpg" width="60%"></img>
 <img src="http://kakao.mebot.kro.kr/MeBot/public/images/wiki/restaurantList2.jpg" width="40%"></img>
-<img src="http://kakao.mebot.kro.kr/MeBot/public/images/wiki/restaurantList3.JPG" width="40%"></img>
+<img src="http://kakao.mebot.kro.kr/MeBot/public/images/wiki/restaurantList3.JPG" width="80%"></img>
