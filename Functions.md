@@ -32,8 +32,8 @@
 ## ● Convenient Category
 **_Translator_**
 
-        ▷ Naver 'Papago' API
+        ▷ 'Papago' API (provide 'Naver')
 **_Analysis picture_**
 
-        ▷ Google 'Cloud Vision' API
+        ▷ 'Cloud Vision' API (provide 'Google')
         ▷ Provide picture in server
