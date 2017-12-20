@@ -1,4 +1,4 @@
-<img src="http://kakao.mebot.kro.kr/MeBot/public/images/wiki/mmee1.gif"></img>
+<img src="http://kakao.mebot.kro.kr/MeBot/public/images/wiki/mainMebot.gif"></img>
 
 ### About Mebot
 
