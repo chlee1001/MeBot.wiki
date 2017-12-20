@@ -34,5 +34,6 @@
 
         ▷ Naver 'Papago' API
 **_Analysis picture_**
+
         ▷ Google 'Cloud Vision' API
         ▷ Provide picture in server
