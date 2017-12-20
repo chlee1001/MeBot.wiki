@@ -1,7 +1,7 @@
 <img src="http://kakao.mebot.kro.kr/MeBot/public/images/wiki/function.jpg"></img>
 
 
-### School Category
+### ● School Category
 **_School Food_**
 
         ▷ '밥대생' API
