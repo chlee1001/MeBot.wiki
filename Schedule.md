@@ -1,1 +1,1 @@
-.
+<img src="http://kakao.mebot.kro.kr/MeBot/public/images/wiki/스케줄.jpg"></img>
