@@ -21,12 +21,12 @@
         ▷ Use database
 **_Recommend restaurant_**
 
-        ▷ Naver search API
+        ▷ 'Search' API (provide 'Naver')
         ▷ Use database
 **_Date notification_**
 
         ▷ '특일정보' API (provide '공공데이터 포탈')
-        ▷ Naver search API
+        ▷ 'Search' API (provide 'Naver')
         ▷ Use database
 
 ## ● Convenient Category
