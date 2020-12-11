@@ -13,4 +13,4 @@
 <del> Sever Address : http://mebot.kro.kr/  </del>
 
 ### More
-PPT : <site><a href="https://drive.chlee1001.synology.me/d/f/592003670449634979">First proposal presentation</a></site>
+PPT : <site><a href="https://drive.chlee1001.synology.me/d/f/592003670449634979">Final presentation</a></site>
