@@ -8,7 +8,9 @@
 ### How to use
 <img src="http://kakao.mebot.kro.kr/MeBot/public/images/wiki/howtouse.png"></img>
 
-### More
-PPT : <site><a href="http://kakao.mebot.kro.kr/MeBot/public/PPT/Me%20Bot_github_upload.pptx">First proposal presentation</a></site>
 
-Sever Address : http://mebot.kro.kr/
+
+<del> Sever Address : http://mebot.kro.kr/  </del>
+
+### More
+PPT : <site><a href="https://drive.chlee1001.synology.me/d/f/592003670449634979">First proposal presentation</a></site>
