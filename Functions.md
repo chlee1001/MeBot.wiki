@@ -1,4 +1,4 @@
-<img src="http://kakao.mebot.kro.kr/MeBot/public/images/wiki/function.jpg"></img>
+<img src="https://user-images.githubusercontent.com/2025813/115492484-d9f14e00-a29c-11eb-9c34-a38ce20ca36f.jpg"></img>
 
 
 ## ● School Category
