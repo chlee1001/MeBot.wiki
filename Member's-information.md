@@ -1,2 +1,2 @@
-<img src="http://kakao.mebot.kro.kr/MeBot/public/images/wiki/info1.jpg"></img>
-<img src="http://kakao.mebot.kro.kr/MeBot/public/images/wiki/info2.jpg"></img>
+<img src="https://user-images.githubusercontent.com/2025813/115492489-db227b00-a29c-11eb-856b-3df0ba95041e.jpg"></img>
+<img src="https://user-images.githubusercontent.com/2025813/115492491-dbbb1180-a29c-11eb-8929-27f2b11583c0.jpg"></img>
